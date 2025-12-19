@@ -4,7 +4,7 @@ from sqlalchemy.orm import declarative_base,sessionmaker
 Base=declarative_base()
 
 
-db_url='sqlite:///first.db'
+db_url='sqlite:///sec.db'
 
 
 engin=create_engine(db_url)

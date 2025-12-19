@@ -27,3 +27,8 @@ class TodoRepository:
         self.sess.commit()
 
         return todo
+    
+    def todo_by_user_id(self,user_id:int):
+        todos=self.sess.query(Todo).filter(Todo.user_id==user_id).all()
+
+        return todos 
